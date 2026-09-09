@@ -8,3 +8,5 @@
 **Process, not qualifications, is the bottleneck.** Self-identifies as bad at networking and at running a structured application process. The gap is process and volume.
 
 **Tends toward building the system rather than starting outreach.**
+
+See also: `agentic-insights/self-knowledge-and-working-style/weaknesses.md` — the underselling reflex traced back to how he reads his own motivation pattern.
